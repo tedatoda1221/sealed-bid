@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sealed Bid</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>✉️ Sealed Bid Tender</h1>
+      <p>No peeking. No changing. Fair prices.</p>
+      <button id="connect">Connect wallet</button>
+      <p id="timer">Connect to see the time left</p>
+    </header>
+
+    <main>
+      <section>
+        <h2><span>1</span> Invite a supplier</h2>
+        <p>Organiser only</p>
+        <input id="bidder" placeholder="Supplier address (0x...)" />
+        <button id="approve">Approve</button>
+      </section>
+
+      <section>
+        <h2><span>2</span> Seal your bid</h2>
+        <p>Your price stays hidden until reveal</p>
+        <input id="price" type="number" placeholder="Price" />
+        <input id="secret" type="password" placeholder="Secret word" />
+        <button id="submit">Seal and submit</button>
+      </section>
+
+      <section>
+        <h2><span>3</span> Open your envelope</h2>
+        <p>After the deadline</p>
+        <input id="revealPrice" type="number" placeholder="Price" />
+        <input id="revealSecret" type="password" placeholder="Secret word" />
+        <button id="reveal">Reveal</button>
+      </section>
+
+      <section class="winner">
+        <h2>🏆 Result</h2>
+        <button id="check">Show winner</button>
+        <p id="result">No result yet</p>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.4/dist/ethers.umd.min.js"></script>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
