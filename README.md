@@ -34,3 +34,9 @@ To run a new tender, deploy your own copy and update `frontend/config.js`.
 
 No payments or deposits, bidders may not reveal, and the organiser
 chooses who is invited. Weak secret words can be guessed.
+
+## MetaMask warning
+
+MetaMask may show "Malicious - flagged as unsafe" on the live link.
+I believe this is a false positive. This is a Sepolia testnet project.
+Please use a test account only, or run it locally with Live Server.
