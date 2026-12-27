@@ -7,7 +7,9 @@ Suppliers send hidden price offers that nobody can peek at or change.
 
 ## Problem
 
-Whoever collects bids can leak a price, swap an offer or accept a late one.
+Campus traders told me shop bidding is often unfair: the winner can be
+known in advance. See docs/problem.md. For shop rentals, deploy with
+highestWins = true.
 
 ## Why blockchain
 

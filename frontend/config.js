@@ -1,4 +1,4 @@
-const CONTRACT_ADDRESS = "0xeBF065D407C5487ad5573B44A97ff60A6Ad2b153"; //address below the sealed bid
+const CONTRACT_ADDRESS = "0xbE22925e24f719E1626217E23236a55eb8810CDc"; //address below the sealed bid
 
 const CONTRACT_ABI = [
   {
